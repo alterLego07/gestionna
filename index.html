@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GESTIONNA Creative Lab – Consultora estratégica en marketing digital, transformación digital y optimización de procesos con más de 12 años de experiencia en LATAM.">
+    <meta name="keywords" content="consultoría estratégica, marketing digital, transformación digital, LATAM, estrategia de marca, GESTIONNA">
+    <meta property="og:title" content="GESTIONNA – Creative Lab | Transformación Digital Estratégica">
+    <meta property="og:description" content="Laboratorio creativo y estratégico que transforma marcas, procesos y comunicación digital en resultados reales.">
+    <title>GESTIONNA – Creative Lab | Transformación Digital Estratégica</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ========== NAVBAR ========== -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="nav-logo">
+                <img src="images/logo.png" alt="GESTIONNA Creative Lab" class="logo-img">
+                <span class="logo-text">GESTIONNA</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#servicios" class="nav-link">Servicios</a></li>
+                <li><a href="#resultados" class="nav-link">Resultados</a></li>
+                <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+                <li><a href="#testimonios" class="nav-link">Clientes</a></li>
+                <li><a href="#contacto" class="nav-link nav-cta">Conversemos →</a></li>
+            </ul>
+            <button class="mobile-menu-toggle" id="menuToggle" aria-label="Abrir menú">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul>
+            <li><a href="#servicios" class="mobile-link">Servicios</a></li>
+            <li><a href="#resultados" class="mobile-link">Resultados</a></li>
+            <li><a href="#nosotros" class="mobile-link">Nosotros</a></li>
+            <li><a href="#testimonios" class="mobile-link">Clientes</a></li>
+            <li><a href="#contacto" class="mobile-link mobile-cta">Conversemos</a></li>
+        </ul>
+    </div>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="inicio">
+        <!-- Background particles -->
+        <div class="particles-container" id="particles"></div>
+        <!-- Background gradient orbs -->
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="hero-badge animate-fade-up">
+                    <span class="badge-dot"></span>
+                    ✦ Laboratorio Creativo &amp; Estratégico · LATAM
+                </div>
+                <h1 class="hero-title animate-fade-up delay-1">
+                    Transformamos marcas, procesos
+                    <span class="gradient-text"> y comunicación digital</span>
+                    en crecimiento real
+                </h1>
+                <p class="hero-subtitle animate-fade-up delay-2">
+                    +12 años de experiencia ayudando a empresas y emprendedores a construir
+                    presencia, estrategia y resultados en el mundo digital.
+                </p>
+                <div class="hero-ctas animate-scale-in delay-3">
+                    <a href="#contacto" class="btn btn-primary">
+                        <span>Iniciemos tu proyecto</span>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                    </a>
+                    <a href="#servicios" class="btn btn-outline">Ver servicios</a>
+                </div>
+                <div class="hero-stats animate-fade-up delay-4">
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="12">0</span><span class="stat-suffix">+</span>
+                        <span class="stat-label">Años de experiencia</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="200">0</span><span class="stat-suffix">+</span>
+                        <span class="stat-label">Proyectos completados</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="8">0</span><span class="stat-suffix"></span>
+                        <span class="stat-label">Países en LATAM</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual animate-fade-rotate">
+                <div class="hero-sphere-wrap">
+                    <!-- Central visual element (CSS-based premium sphere) -->
+                    <div class="hero-sphere">
+                        <div class="sphere-ring ring-1"></div>
+                        <div class="sphere-ring ring-2"></div>
+                        <div class="sphere-ring ring-3"></div>
+                        <div class="sphere-core">
+                            <svg width="80" height="80" viewBox="0 0 100 100" fill="none">
+                                <circle cx="50" cy="50" r="35" stroke="rgba(200,167,154,0.6)" stroke-width="1.5"/>
+                                <circle cx="50" cy="50" r="20" fill="rgba(200,167,154,0.15)" stroke="rgba(200,167,154,0.4)" stroke-width="1"/>
+                                <path d="M30 50 L50 30 L70 50 L50 70 Z" stroke="rgba(200,167,154,0.8)" stroke-width="1.5" fill="rgba(200,167,154,0.08)"/>
+                                <circle cx="50" cy="30" r="3" fill="#C8A79A"/>
+                                <circle cx="70" cy="50" r="3" fill="#C8A79A"/>
+                                <circle cx="50" cy="70" r="3" fill="#C8A79A"/>
+                                <circle cx="30" cy="50" r="3" fill="#C8A79A"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <!-- Floating cards around sphere -->
+                    <div class="float-card float-card-1">
+                        <span class="fc-icon">📈</span>
+                        <span class="fc-text">+340% visibilidad</span>
+                    </div>
+                    <div class="float-card float-card-2">
+                        <span class="fc-icon">🎯</span>
+                        <span class="fc-text">Estrategia ROI</span>
+                    </div>
+                    <div class="float-card float-card-3">
+                        <span class="fc-icon">⚡</span>
+                        <span class="fc-text">Resultados en 90 días</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SOCIAL PROOF STRIP ========== -->
+    <section class="social-proof">
+        <div class="container">
+            <p class="proof-label">Empresas y marcas que confiaron en nosotros</p>
+            <div class="proof-logos">
+                <div class="proof-logo">MULTINACIONAL A</div>
+                <div class="proof-logo">STARTUP LATAM</div>
+                <div class="proof-logo">PYME DIGITAL</div>
+                <div class="proof-logo">MARCA PERSONAL</div>
+                <div class="proof-logo">AGENCIA B2B</div>
+                <div class="proof-logo">E-COMMERCE CO</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SERVICIOS ========== -->
+    <section class="section" id="servicios">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">✦ Lo que hacemos</span>
+                <h2 class="section-title">Servicios diseñados para <span class="gradient-text">hacerte crecer</span></h2>
+                <p class="section-subtitle">Combinamos metodología, creatividad y datos para construir soluciones que generan impacto real.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card-flip reveal">
+                    <div class="service-card-inner">
+                        <div class="service-card-front">
+                            <div class="service-visual sv-1">
+                                <div class="sv-icon">🎨</div>
+                                <div class="sv-lines">
+                                    <span></span><span></span><span></span>
+                                </div>
+                            </div>
+                            <div class="service-overlay">
+                                <h3 class="service-title-front">Estrategia de Marca</h3>
+                            </div>
+                        </div>
+                        <div class="service-card-back glass-card">
+                            <div class="back-icon">🎨</div>
+                            <h3 class="service-title-back">Estrategia de Marca</h3>
+                            <p class="service-description">Construimos identidades sólidas y memorables. Desde el posicionamiento hasta el sistema visual, alineamos tu marca con tu propósito y tu mercado.</p>
+                            <div class="service-features">
+                                <span class="feature-tag">Identidad Visual</span>
+                                <span class="feature-tag">Posicionamiento</span>
+                                <span class="feature-tag">Brand Voice</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card-flip reveal">
+                    <div class="service-card-inner">
+                        <div class="service-card-front">
+                            <div class="service-visual sv-2">
+                                <div class="sv-icon">📊</div>
+                                <div class="sv-lines"><span></span><span></span><span></span></div>
+                            </div>
+                            <div class="service-overlay">
+                                <h3 class="service-title-front">Marketing Digital</h3>
+                            </div>
+                        </div>
+                        <div class="service-card-back glass-card">
+                            <div class="back-icon">📊</div>
+                            <h3 class="service-title-back">Marketing Digital</h3>
+                            <p class="service-description">Estrategias multicanal orientadas a resultados. SEO, Paid Media, Email Marketing y contenido que convierte audiencias en clientes.</p>
+                            <div class="service-features">
+                                <span class="feature-tag">SEO/SEM</span>
+                                <span class="feature-tag">Paid Media</span>
+                                <span class="feature-tag">Contenido</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card-flip reveal">
+                    <div class="service-card-inner">
+                        <div class="service-card-front">
+                            <div class="service-visual sv-3">
+                                <div class="sv-icon">⚙️</div>
+                                <div class="sv-lines"><span></span><span></span><span></span></div>
+                            </div>
+                            <div class="service-overlay">
+                                <h3 class="service-title-front">Optimización de Procesos</h3>
+                            </div>
+                        </div>
+                        <div class="service-card-back glass-card">
+                            <div class="back-icon">⚙️</div>
+                            <h3 class="service-title-back">Optimización de Procesos</h3>
+                            <p class="service-description">Mapeamos y rediseñamos los flujos de trabajo de tu negocio para eliminar fricciones, reducir costos y multiplicar la eficiencia operativa.</p>
+                            <div class="service-features">
+                                <span class="feature-tag">Automatización</span>
+                                <span class="feature-tag">Flujos de Trabajo</span>
+                                <span class="feature-tag">Eficiencia</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-card-flip reveal">
+                    <div class="service-card-inner">
+                        <div class="service-card-front">
+                            <div class="service-visual sv-4">
+                                <div class="sv-icon">🚀</div>
+                                <div class="sv-lines"><span></span><span></span><span></span></div>
+                            </div>
+                            <div class="service-overlay">
+                                <h3 class="service-title-front">Transformación Digital</h3>
+                            </div>
+                        </div>
+                        <div class="service-card-back glass-card">
+                            <div class="back-icon">🚀</div>
+                            <h3 class="service-title-back">Transformación Digital</h3>
+                            <p class="service-description">Acompañamos a tu empresa en la adopción de herramientas y culturas digitales que generan ventajas competitivas reales y sostenibles.</p>
+                            <div class="service-features">
+                                <span class="feature-tag">Digital Roadmap</span>
+                                <span class="feature-tag">Cultura Digital</span>
+                                <span class="feature-tag">Herramientas</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="service-card-flip reveal">
+                    <div class="service-card-inner">
+                        <div class="service-card-front">
+                            <div class="service-visual sv-5">
+                                <div class="sv-icon">💬</div>
+                                <div class="sv-lines"><span></span><span></span><span></span></div>
+                            </div>
+                            <div class="service-overlay">
+                                <h3 class="service-title-front">Gestión de Comunidades</h3>
+                            </div>
+                        </div>
+                        <div class="service-card-back glass-card">
+                            <div class="back-icon">💬</div>
+                            <h3 class="service-title-back">Gestión de Comunidades</h3>
+                            <p class="service-description">Construimos y activamos comunidades online que amplifican tu mensaje, generan confianza y se convierten en tu mejor canal de ventas.</p>
+                            <div class="service-features">
+                                <span class="feature-tag">Redes Sociales</span>
+                                <span class="feature-tag">Engagement</span>
+                                <span class="feature-tag">Community Building</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="service-card-flip reveal">
+                    <div class="service-card-inner">
+                        <div class="service-card-front">
+                            <div class="service-visual sv-6">
+                                <div class="sv-icon">🧠</div>
+                                <div class="sv-lines"><span></span><span></span><span></span></div>
+                            </div>
+                            <div class="service-overlay">
+                                <h3 class="service-title-front">Consultoría Estratégica</h3>
+                            </div>
+                        </div>
+                        <div class="service-card-back glass-card">
+                            <div class="back-icon">🧠</div>
+                            <h3 class="service-title-back">Consultoría Estratégica</h3>
+                            <p class="service-description">Sesiones de diagnóstico y planificación estratégica para PYMES, marcas personales y corporativos que necesitan claridad y dirección comprobada.</p>
+                            <div class="service-features">
+                                <span class="feature-tag">Diagnóstico</span>
+                                <span class="feature-tag">Plan Acción</span>
+                                <span class="feature-tag">Mentoría</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== RESULTADOS / SHOWCASE ========== -->
+    <section class="section section-dark" id="resultados">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">✦ Métricas reales</span>
+                <h2 class="section-title">Resultados que <span class="gradient-text">hablan por sí solos</span></h2>
+                <p class="section-subtitle">No prometemos futuros inciertos. Mostramos lo que hemos logrado.</p>
+            </div>
+
+            <div class="results-grid">
+                <div class="result-card glass-card reveal">
+                    <div class="result-icon">📈</div>
+                    <div class="result-number"><span class="counter" data-target="340">0</span>%</div>
+                    <div class="result-label">Aumento promedio en visibilidad orgánica</div>
+                    <div class="result-desc">Nuestros clientes ven un crecimiento sostenido en 6 meses</div>
+                </div>
+                <div class="result-card glass-card reveal">
+                    <div class="result-icon">🎯</div>
+                    <div class="result-number"><span class="counter" data-target="4">0</span>x</div>
+                    <div class="result-label">Retorno de inversión promedio</div>
+                    <div class="result-desc">En campañas de marketing digital estratégico</div>
+                </div>
+                <div class="result-card glass-card reveal">
+                    <div class="result-icon">⏱️</div>
+                    <div class="result-number"><span class="counter" data-target="90">0</span></div>
+                    <div class="result-label">Días para ver primeros resultados</div>
+                    <div class="result-desc">Metodología ágil con sprints de impacto rápido</div>
+                </div>
+                <div class="result-card glass-card reveal">
+                    <div class="result-icon">🌎</div>
+                    <div class="result-number"><span class="counter" data-target="8">0</span></div>
+                    <div class="result-label">Países en los que hemos operado</div>
+                    <div class="result-desc">Experiencia real en mercados LATAM complejos</div>
+                </div>
+            </div>
+
+            <!-- Case Study highlight -->
+            <div class="case-study reveal">
+                <div class="cs-content">
+                    <span class="section-label">Caso de éxito destacado</span>
+                    <h3>De cero presencia digital a referente de industria en 8 meses</h3>
+                    <p>Trabajamos con una PYME del sector retail latinoamericano que no tenía presencia digital. Diseñamos su estrategia completa: marca, contenido, SEO y comunidad. Resultado: 12.000 seguidores orgánicos, +280% de tráfico web y 3x ventas online en el primer año.</p>
+                    <a href="#contacto" class="btn btn-primary btn-sm">Quiero resultados similares →</a>
+                </div>
+                <div class="cs-visual">
+                    <div class="cs-metric"><span class="cs-number">12K</span><span class="cs-mlabel">Seguidores orgánicos</span></div>
+                    <div class="cs-metric"><span class="cs-number">+280%</span><span class="cs-mlabel">Tráfico web</span></div>
+                    <div class="cs-metric"><span class="cs-number">3x</span><span class="cs-mlabel">Ventas online</span></div>
+                    <div class="cs-metric"><span class="cs-number">8</span><span class="cs-mlabel">Meses de trabajo</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== NOSOTROS ========== -->
+    <section class="section" id="nosotros">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-visual reveal">
+                    <div class="about-sphere">
+                        <div class="about-sphere-inner">
+                            <img src="images/logo.png" alt="GESTIONNA Creative Lab" class="about-logo">
+                        </div>
+                        <div class="about-ring ring-a"></div>
+                        <div class="about-ring ring-b"></div>
+                        <!-- Floating badges -->
+                        <div class="about-badge ab-1">🧠 Estrategia</div>
+                        <div class="about-badge ab-2">🎨 Creatividad</div>
+                        <div class="about-badge ab-3">📊 Datos</div>
+                    </div>
+                </div>
+                <div class="about-content reveal">
+                    <span class="section-label">✦ Quiénes somos</span>
+                    <h2 class="section-title">Un laboratorio donde la <span class="gradient-text">estrategia se convierte en resultados</span></h2>
+                    <p class="about-text">GESTIONNA nació de la convicción de que el crecimiento digital no es magia: es metodología, datos y la combinación correcta de creatividad y estrategia.</p>
+                    <p class="about-text">Con más de 12 años liderando proyectos en empresas multinacionales y mercados de LATAM, hemos visto de primera mano qué funciona y qué no. Eso nos convirtió en el socio estratégico que ninguna agencia tradicional puede ser.</p>
+                    <div class="about-pillars">
+                        <div class="pillar">
+                            <div class="pillar-icon">🔬</div>
+                            <div>
+                                <strong>Laboratorio</strong>
+                                <span>Probamos, medimos y escalamos</span>
+                            </div>
+                        </div>
+                        <div class="pillar">
+                            <div class="pillar-icon">🌐</div>
+                            <div>
+                                <strong>LATAM-first</strong>
+                                <span>Entendemos tus mercados</span>
+                            </div>
+                        </div>
+                        <div class="pillar">
+                            <div class="pillar-icon">🤝</div>
+                            <div>
+                                <strong>Aliados, no proveedores</strong>
+                                <span>Tu éxito es el nuestro</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PROCESO ========== -->
+    <section class="section section-dark">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">✦ Cómo trabajamos</span>
+                <h2 class="section-title">Un proceso diseñado para <span class="gradient-text">maximizar tu inversión</span></h2>
+            </div>
+            <div class="process-steps">
+                <div class="process-step reveal">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Diagnóstico</h3>
+                        <p>Analizamos tu situación actual: marca, procesos, presencia digital y mercado. Sin supuestos, solo datos y realidad.</p>
+                    </div>
+                </div>
+                <div class="process-line"></div>
+                <div class="process-step reveal">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Estrategia</h3>
+                        <p>Diseñamos un plan accionable y personalizado con objetivos claros, tiempos definidos y KPIs medibles.</p>
+                    </div>
+                </div>
+                <div class="process-line"></div>
+                <div class="process-step reveal">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Ejecución</h3>
+                        <p>Implementamos con metodología ágil. Sprints de 30 días con entregables concretos y ajustes continuos.</p>
+                    </div>
+                </div>
+                <div class="process-line"></div>
+                <div class="process-step reveal">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h3>Escala</h3>
+                        <p>Lo que funciona, lo escalamos. Multiplicamos los canales que generan retorno real para tu negocio.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== TESTIMONIOS ========== -->
+    <section class="section" id="testimonios">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">✦ Lo que dicen de nosotros</span>
+                <h2 class="section-title">Clientes que <span class="gradient-text">crecieron con GESTIONNA</span></h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card glass-card reveal">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"GESTIONNA transformó completamente nuestra presencia digital. En 6 meses pasamos de ser desconocidos en nuestro mercado a ser la referencia en nuestro sector. Su metodología es única y los resultados hablan por sí solos."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MA</div>
+                        <div>
+                            <strong>María Alejandra R.</strong>
+                            <span>CEO · Retail LATAM</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card glass-card reveal">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Lo que más me impresionó fue su capacidad de entender mi negocio antes de proponer soluciones. No eran vendedores, eran estrategas. El ROI de nuestra inversión superó todas las expectativas."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JC</div>
+                        <div>
+                            <strong>Juan Carlos M.</strong>
+                            <span>Fundador · Startup Fintech</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card glass-card reveal">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Llevamos 2 años trabajando con el equipo de GESTIONNA. Han sido mucho más que una agencia: son parte de nuestro equipo estratégico. Cada decisión de marketing pasa por ellos."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">LP</div>
+                        <div>
+                            <strong>Laura P.</strong>
+                            <span>Directora · Multinacional B2B</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CTA FINAL ========== -->
+    <section class="section cta-section" id="contacto">
+        <div class="cta-bg-glow"></div>
+        <div class="container">
+            <div class="cta-content reveal">
+                <span class="section-label">✦ ¿Listo para crecer?</span>
+                <h2 class="cta-title">¿Tu marca merece estar en el siguiente nivel?</h2>
+                <p class="cta-subtitle">Agenda una sesión de diagnóstico gratuita de 30 minutos. Sin compromisos, solo claridad estratégica.</p>
+                <div class="cta-actions">
+                    <a href="mailto:hola@gestionna.com" class="btn btn-primary btn-lg">
+                        <span>Agenda tu sesión gratuita</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                    </a>
+                    <a href="https://wa.me/5491100000000" class="btn btn-outline btn-lg" target="_blank">
+                        <span>WhatsApp directo</span>
+                    </a>
+                </div>
+                <p class="cta-note">📍 Respondemos en menos de 24 horas · Atendemos toda LATAM</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <img src="images/logo.png" alt="GESTIONNA" class="footer-logo-img">
+                        <span>GESTIONNA</span>
+                    </div>
+                    <p class="footer-tagline">Más de 12 años transformando procesos, marcas y estrategias digitales en resultados reales.</p>
+                    <div class="footer-socials">
+                        <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+                        <a href="#" class="social-link" aria-label="Instagram">ig</a>
+                        <a href="#" class="social-link" aria-label="Twitter">tw</a>
+                        <a href="#" class="social-link" aria-label="YouTube">yt</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Servicios</h4>
+                    <ul>
+                        <li><a href="#servicios">Estrategia de Marca</a></li>
+                        <li><a href="#servicios">Marketing Digital</a></li>
+                        <li><a href="#servicios">Optimización de Procesos</a></li>
+                        <li><a href="#servicios">Transformación Digital</a></li>
+                        <li><a href="#servicios">Gestión de Comunidades</a></li>
+                        <li><a href="#servicios">Consultoría Estratégica</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Empresa</h4>
+                    <ul>
+                        <li><a href="#nosotros">Quiénes somos</a></li>
+                        <li><a href="#resultados">Resultados</a></li>
+                        <li><a href="#testimonios">Clientes</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Contacto</h4>
+                    <ul>
+                        <li><a href="mailto:hola@gestionna.com">hola@gestionna.com</a></li>
+                        <li><a href="https://wa.me/5491100000000">WhatsApp</a></li>
+                        <li><span>LATAM · Argentina · Colombia · México</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 GESTIONNA – Creative Lab. Todos los derechos reservados.</p>
+                <div class="footer-legal">
+                    <a href="#">Política de Privacidad</a>
+                    <a href="#">Términos de Servicio</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
